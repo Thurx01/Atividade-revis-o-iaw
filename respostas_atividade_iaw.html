@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade de Revisão - IAW</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.5; max-width: 900px; margin: 30px auto; padding: 0 18px; color: #222; }
+        h1, h2 { color: #174a7e; }
+        section { border-bottom: 1px solid #ccc; padding: 12px 0 20px; }
+        pre { background: #f3f3f3; padding: 12px; overflow-x: auto; border-radius: 6px; white-space: pre-wrap; }
+        code { font-family: Consolas, monospace; }
+    </style>
+</head>
+<body>
+    <h1>Atividade de Revisão – Internet e Aplicações WEB</h1>
+    <p><strong>Aluno:</strong> Arthur Vieira Sousa</p>
+    <p><strong>Curso:</strong> TDS – IFPI</p>
+
+    <section><h2>R1 – Estrutura HTML</h2>
+    <p><strong>a)</strong></p>
+    <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="pt-br"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Meu site&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Bem-vindo!&lt;/h1&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+    <p><strong>b)</strong></p>
+    <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="pt-BR"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Portal dos alunos&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Notícias&lt;/h1&gt;
+    &lt;p&gt;Confira as notícias do campus.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre></section>
+
+    <section><h2>R2 – Elementos de texto</h2>
+    <pre><code>&lt;head&gt;
+    &lt;title&gt;Portal acadêmico&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Notícias do campus&lt;/h1&gt;
+    &lt;h2&gt;Eventos&lt;/h2&gt;
+    &lt;p&gt;Estou aprendendo HTML.&lt;/p&gt;
+    &lt;p&gt;
+        Nome: Ana&lt;br&gt;
+        Endereço: Rua das Flores, 100
+    &lt;/p&gt;
+&lt;/body&gt;</code></pre></section>
+
+    <section><h2>R3 – Aninhamento de tags</h2>
+    <p><strong>a)</strong></p><pre><code>&lt;h1&gt;&lt;strong&gt;Aprendendo HTML&lt;/strong&gt;&lt;/h1&gt;</code></pre>
+    <p><strong>b)</strong></p><pre><code>&lt;p&gt;Estudar &lt;strong&gt;HTML e &lt;em&gt;CSS&lt;/em&gt;&lt;/strong&gt; é importante.&lt;/p&gt;</code></pre>
+    <p><strong>c)</strong></p><pre><code>&lt;h1&gt;&lt;em&gt;Minha &lt;u&gt;página&lt;/u&gt;&lt;/em&gt;&lt;/h1&gt;</code></pre>
+    <p><strong>d)</strong></p><pre><code>&lt;h2&gt;&lt;a href="cursos.html"&gt;Conheça nossos cursos&lt;/a&gt;&lt;/h2&gt;</code></pre></section>
+
+    <section><h2>R4 – Comentários e entidades HTML</h2>
+    <p><strong>a)</strong></p><pre><code>&lt;h1&gt;Cursos disponíveis&lt;/h1&gt;
+&lt;!--
+&lt;p&gt;Inscrições em breve.&lt;/p&gt;
+--&gt;
+&lt;p&gt;Consulte a programação dos cursos.&lt;/p&gt;</code></pre>
+    <p><strong>b)</strong></p><pre><code>&lt;p&gt;Use &amp;lt;p&amp;gt; para criar parágrafos.&lt;/p&gt;</code></pre></section>
+
+    <section><h2>R5 – Abreviações e fórmulas</h2>
+    <p><strong>a)</strong></p><pre><code>&lt;p&gt;
+    Estudo no
+    &lt;abbr title="Instituto Federal do Piauí"&gt;IFPI&lt;/abbr&gt;.
+&lt;/p&gt;</code></pre>
+    <p><strong>b)</strong></p><pre><code>&lt;p&gt;Fórmula da água: H&lt;sub&gt;2&lt;/sub&gt;O&lt;/p&gt;
+&lt;p&gt;Potência: 10&lt;sup&gt;3&lt;/sup&gt;&lt;/p&gt;</code></pre></section>
+
+    <section><h2>R6 – CSS externo</h2>
+    <pre><code>&lt;head&gt;
+    &lt;title&gt;Meu site&lt;/title&gt;
+    &lt;link rel="stylesheet" href="estilos.css"&gt;
+&lt;/head&gt;</code></pre></section>
+
+    <section><h2>R7 – Cores CSS</h2>
+    <p><strong>a)</strong></p><pre><code>p {
+    color: blue;
+    background-color: yellow;
+}</code></pre>
+    <p><strong>b)</strong> “Inscrições encerradas.”: vermelho (red). “Novas turmas serão anunciadas.”: azul (blue).</p></section>
+
+    <section><h2>R8 – Fontes</h2>
+    <p><strong>a)</strong></p><pre><code>body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.5rem;
+}</code></pre>
+    <p><strong>b)</strong></p><pre><code>body {
+    font-family: Arial, Helvetica, sans-serif;
+}</code></pre></section>
+
+    <section><h2>R9 – Formatação de texto</h2>
+    <p><strong>a)</strong></p><pre><code>.destaque {
+    font-weight: bold;
+    font-style: italic;
+}</code></pre>
+    <p><strong>b)</strong></p><pre><code>.titulo {
+    text-transform: uppercase;
+    letter-spacing: 0.2rem;
+}</code></pre></section>
+
+    <section><h2>R10 – Texto e unidades relativas</h2>
+    <p><strong>a)</strong></p><pre><code>p {
+    text-align: justify;
+    line-height: 1.5;
+}</code></pre>
+    <p><strong>b)</strong> h2: 24 pixels. p: 30 pixels.</p></section>
+
+    <section><h2>R11 – Agrupamento de seletores</h2>
+    <pre><code>h1, h2 {
+    text-align: center;
+}</code></pre></section>
+
+    <section><h2>R12 – Imagens</h2>
+    <p><strong>a)</strong></p><pre><code>&lt;img src="imagens/campus.jpg"
+     alt="Entrada do campus do IFPI"&gt;</code></pre>
+    <p><strong>b)</strong></p><pre><code>.foto {
+    width: 300px;
+    height: 200px;
+}</code></pre></section>
+
+    <section><h2>R13 – Largura das imagens</h2>
+    <p>Miniatura: 150 pixels. Destaque: 300 pixels.</p></section>
+
+    <section><h2>R14 – Imagens de fundo</h2>
+    <p><strong>a)</strong></p><pre><code>body {
+    background-image: url("imagens/fundo.png");
+    background-repeat: no-repeat;
+}</code></pre>
+    <p><strong>b)</strong></p><pre><code>body {
+    background-image: url("imagens/faixa.png");
+    background-repeat: repeat-y;
+}</code></pre></section>
+
+    <section><h2>R15 – Listas</h2>
+    <p><strong>a)</strong></p><pre><code>&lt;ol&gt;
+    &lt;li&gt;HTML&lt;/li&gt;
+    &lt;li&gt;CSS&lt;/li&gt;
+    &lt;li&gt;JavaScript&lt;/li&gt;
+&lt;/ol&gt;</code></pre>
+    <p><code>&lt;ol&gt;</code> delimita a lista ordenada; <code>&lt;li&gt;</code> delimita cada item.</p>
+    <p><strong>b)</strong></p><pre><code>&lt;ul&gt;
+    &lt;li&gt;Arroz&lt;/li&gt;
+    &lt;li&gt;Feijão&lt;/li&gt;
+    &lt;li&gt;Leite&lt;/li&gt;
+&lt;/ul&gt;</code></pre></section>
+
+    <section><h2>R16 – Marcadores das listas</h2>
+    <p><strong>a)</strong></p><pre><code>&lt;ul&gt;
+    &lt;li&gt;Arroz&lt;/li&gt;
+    &lt;li&gt;Feijão&lt;/li&gt;
+&lt;/ul&gt;
+
+ul {
+    list-style-type: square;
+}</code></pre>
+    <p><strong>b)</strong></p><pre><code>.tarefas {
+    list-style-image: url("imagens/check.png");
+}</code></pre></section>
+
+    <section><h2>R17 – Numeração de listas</h2>
+    <p><strong>a)</strong></p><pre><code>&lt;ol start="5" reversed&gt;
+    &lt;li&gt;HTML&lt;/li&gt;
+    &lt;li&gt;CSS&lt;/li&gt;
+    &lt;li&gt;JavaScript&lt;/li&gt;
+&lt;/ol&gt;</code></pre>
+    <p><strong>b)</strong> Revisar o código: 3. Publicar o site: 2.</p></section>
+
+    <section><h2>R18 – Lista de definições</h2>
+    <p><strong>Primeira parte:</strong></p><pre><code>&lt;dl&gt;
+    &lt;dt&gt;HTML&lt;/dt&gt;
+    &lt;dd&gt;Linguagem de marcação de hipertexto&lt;/dd&gt;
+    &lt;dt&gt;CSS&lt;/dt&gt;
+    &lt;dd&gt;Linguagem que define a apresentação das páginas&lt;/dd&gt;
+&lt;/dl&gt;</code></pre>
+    <p><strong>Segunda parte:</strong></p><pre><code>&lt;dl&gt;
+    &lt;dt&gt;API&lt;/dt&gt;
+    &lt;dd&gt;Interface de Programação de Aplicações&lt;/dd&gt;
+&lt;/dl&gt;</code></pre></section>
+
+    <section><h2>R19 – Lista aninhada</h2>
+    <pre><code>&lt;ul&gt;
+    &lt;li&gt;Tecnologias
+        &lt;ul&gt;
+            &lt;li&gt;HTML&lt;/li&gt;
+            &lt;li&gt;CSS&lt;/li&gt;
+        &lt;/ul&gt;
+    &lt;/li&gt;
+    &lt;li&gt;Ferramentas&lt;/li&gt;
+&lt;/ul&gt;</code></pre></section>
+
+    <section><h2>R20 – Link para outro site</h2>
+    <pre><code>&lt;a href="https://www.ifpi.edu.br"
+   target="_blank"
+   rel="noopener noreferrer"&gt;
+    Portal do IFPI
+&lt;/a&gt;</code></pre></section>
+
+    <section><h2>R21 – Caminhos e destinos dos links</h2>
+    <p><strong>a)</strong></p><pre><code>&lt;a href="sobre.html"&gt;Sobre o projeto&lt;/a&gt;
+&lt;a href="#contato"&gt;Ir para contato&lt;/a&gt;
+&lt;h2 id="contato"&gt;Contato&lt;/h2&gt;</code></pre>
+    <p><strong>b)</strong></p><pre><code>&lt;a href="cursos.html#inscricao"&gt;
+    &lt;img src="imagens/cursos.png"
+         alt="Acessar a inscrição nos cursos"&gt;
+&lt;/a&gt;</code></pre></section>
+
+    <section><h2>R22 – Estados dos links</h2>
+    <p><strong>a)</strong></p><pre><code>a:visited {
+    color: purple;
+}
+a:hover {
+    color: red;
+}</code></pre>
+    <p><strong>b)</strong></p><pre><code>a:focus {
+    text-decoration: underline;
+}</code></pre></section>
+
+    <section><h2>R23 – Imagem como link</h2>
+    <pre><code>&lt;a href="https://www.ifpi.edu.br"&gt;
+    &lt;img src="imagens/brasao.png"
+         alt="Acessar o portal do IFPI"&gt;
+&lt;/a&gt;</code></pre></section>
+
+    <section><h2>R24 – Estrutura de tabelas</h2>
+    <p><strong>a)</strong></p><pre><code>&lt;table&gt;
+    &lt;tr&gt;
+        &lt;th&gt;Aluno&lt;/th&gt;
+        &lt;th&gt;Nota&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Ana&lt;/td&gt;
+        &lt;td&gt;8,0&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+    <p><strong>b)</strong></p><pre><code>&lt;table&gt;
+    &lt;thead&gt;
+        &lt;tr&gt;
+            &lt;th&gt;Produto&lt;/th&gt;
+            &lt;th&gt;Preço&lt;/th&gt;
+        &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+        &lt;tr&gt;
+            &lt;td&gt;Caderno&lt;/td&gt;
+            &lt;td&gt;12,00&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tbody&gt;
+&lt;/table&gt;</code></pre></section>
+
+    <section><h2>R25 – Mesclagem de células</h2>
+    <p><strong>a)</strong></p><pre><code>&lt;table&gt;
+    &lt;tr&gt;
+        &lt;th colspan="3"&gt;Oferta de vagas&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td rowspan="2"&gt;Informática&lt;/td&gt;
+        &lt;td&gt;Manhã&lt;/td&gt;
+        &lt;td&gt;20&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Tarde&lt;/td&gt;
+        &lt;td&gt;15&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+    <p><strong>b)</strong></p><pre><code>&lt;table&gt;
+    &lt;tr&gt;
+        &lt;th rowspan="2"&gt;Aluno&lt;/th&gt;
+        &lt;th colspan="2"&gt;Notas&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;th&gt;Prova 1&lt;/th&gt;
+        &lt;th&gt;Prova 2&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Ana&lt;/td&gt;
+        &lt;td&gt;8,0&lt;/td&gt;
+        &lt;td&gt;9,0&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;</code></pre></section>
+
+    <section><h2>R26 – Legendas e largura</h2>
+    <p><strong>a)</strong></p><pre><code>&lt;table&gt;
+    &lt;caption&gt;Estoque de materiais&lt;/caption&gt;
+    &lt;tr&gt;
+        &lt;th&gt;Produto&lt;/th&gt;
+        &lt;th&gt;Quantidade&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Caderno&lt;/td&gt;
+        &lt;td&gt;12&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+    <p><strong>b)</strong></p><pre><code>&lt;tr&gt;
+    &lt;td colspan="3"&gt;Resultados sujeitos à revisão&lt;/td&gt;
+&lt;/tr&gt;</code></pre></section>
+
+    <section><h2>R27 – Bordas</h2>
+    <p><strong>a)</strong></p><pre><code>table {
+    border-collapse: collapse;
+}
+th, td {
+    border: 1px solid black;
+}</code></pre>
+    <p><strong>b)</strong></p><pre><code>table {
+    border-collapse: separate;
+    border-spacing: 8px;
+}</code></pre></section>
+
+    <section><h2>R28 – Formatação das células</h2>
+    <p><strong>a)</strong></p><pre><code>th, td {
+    padding: 10px;
+}
+td.preco {
+    text-align: right;
+}</code></pre>
+    <p><strong>b)</strong></p><pre><code>tbody td:nth-child(3) {
+    text-align: right;
+    font-weight: bold;
+}</code></pre></section>
+
+    <section><h2>R29 – Cores das linhas</h2>
+    <p><strong>a)</strong></p><pre><code>tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+tbody tr:hover {
+    background-color: #cfe8ff;
+}</code></pre>
+    <p><strong>b)</strong></p><pre><code>tr:hover td {
+    background-color: yellow;
+}</code></pre></section>
+
+    <section><h2>R30 – Mesclagem vertical</h2>
+    <p><strong>a)</strong></p><pre><code>&lt;table&gt;
+    &lt;tr&gt;
+        &lt;th&gt;Curso&lt;/th&gt;
+        &lt;th&gt;Aluno&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td rowspan="2"&gt;Informática&lt;/td&gt;
+        &lt;td&gt;Ana&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Bruno&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+    <p><strong>b)</strong> A célula Informática já possui <code>rowspan="2"</code>, ocupando duas linhas da tabela. Por isso, não deve ser repetida na linha de Bruno.</p></section>
+</body>
+</html>
